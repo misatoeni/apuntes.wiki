@@ -1,4 +1,4 @@
-Notas sobre frameworks, lenguajes de programación, etc.
+Notes about frameworks, programming languages, etc.
 ***
 
 > Frameworks
